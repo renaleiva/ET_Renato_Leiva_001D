@@ -73,11 +73,42 @@ def leer_opcion():
         print("Error, la opcion debe ser un numero entero valido.")
 
 def cupos_genero(genero, peliculas, cartelera):
+
+
     genero = genero.lower()
 
     for genero in peliculas:
         buscar_codigo = cartelera[2]
-        buscar_codigo += 1        
+        buscar_codigo += 1 
+        return True       
+
+def busqueda_precio(p_min, p_max, cartelera):
+    for p_min, p_max in cartelera:
+        dentro_rango = cartelera[0]
+        cupo_disp = cartelera[1]
+
+        if p_min < dentro_rango < p_max:
+            return dentro_rango
+        else:
+            print("No hay peliculas en ese rango de precios.")
+
+        if cupo_disp != 0:
+            return cupo_disp
+
+        print(f"Peliculas que estan en el rango de precio: {dentro_rango}")
+        print(f"Cupos disponibles de {dentro_rango} = {cupo_disp}.")
+        return True
+    
+def buscar_codigo(codigo, cartelera):
+    for codigo in cartelera:
+        return True
+    else:
+        return False
+    
+def     
+       
+
+
 
 
     
