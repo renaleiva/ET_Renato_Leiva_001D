@@ -105,7 +105,23 @@ def buscar_codigo(codigo, cartelera):
     else:
         return False
     
-def     
+def actualizar_precio(codigo, nuevo_precio,cartelera):
+    buscar_codigo = buscar_codigo.lower()
+    if buscar_codigo == False:
+        nuevo_precio = cartelera[1]
+        nuevo_precio += cartelera[1].append()
+        return True
+    else:
+        return False
+    
+def agregar_pelicula(codigo, titulo, genero, duracion, clasificacion, idioma, es_3d, precio, cupos)
+
+
+def eliminar_pelicula(codigo):
+    
+
+
+
        
 
 
