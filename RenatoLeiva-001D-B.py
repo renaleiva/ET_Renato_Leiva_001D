@@ -4,6 +4,7 @@ def validar_titulo(titulo):
         return False
     else:
         print(f"Titulo {titulo} guardado con exito.")
+        return True
 
 def validar_genero(genero):
     if genero == "":
@@ -28,6 +29,8 @@ def clasificacion_audiencia(clasificacion):
         return True
     else:
         print("Error, la clasificacion debe estar entre 'A', 'B', 'C'.") 
+        return False
+    
 
 def validar_idioma(idioma):
     if idioma == "":
@@ -71,6 +74,7 @@ def leer_opcion():
             print("Error, la opcion debe estar entre 1 0 6.")
     except ValueError:
         print("Error, la opcion debe ser un numero entero valido.")
+        return 
 
 def cupos_genero(genero, peliculas, cartelera):
 
@@ -80,6 +84,7 @@ def cupos_genero(genero, peliculas, cartelera):
     for genero in peliculas:
         buscar_codigo = cartelera[2]
         buscar_codigo += 1 
+        print(f"Los cupos disponibles de esta pelicula son de {buscar_codigo}")
         return True       
 
 def busqueda_precio(p_min, p_max, cartelera):
@@ -117,8 +122,71 @@ def actualizar_precio(codigo, nuevo_precio,cartelera):
 def agregar_pelicula(codigo, titulo, genero, duracion, clasificacion, idioma, es_3d, precio, cupos)
 
 
-def eliminar_pelicula(codigo):
+def eliminar_pelicula(codigo, cartelera, peliculas):
+    buscar_codigo = buscar_codigo.lower()
+    if buscar_codigo == True:
+        eliminar_codigo = cartelera[1].pop()
+        eliminar_codigo = peliculas[2].pop()
+        return True
+    else:
+        return False
+
+def main():
     
+    peliculas = {
+'P101': ['Luz de Otoño', 'drama', 110, 'B', 'Español', False],
+'P102': ['Noche Neón', 'acción', 125, 'C', 'Ingles', True],
+'P103': ['Planeta Agua', 'documental', 90, 'A', 'Español', False],
+'P104': ['Risa Total', 'comedia', 105, 'A', 'Español', True],
+'P105': ['Código Zero', 'thriller', 118, 'C', 'Ingles', True],
+'P106': ['Viaje Lunar', 'ciencia ficción', 132, 'B', 'Ingles', False],
+    }
+
+    cartelera = {
+'P101': [5990, 40],
+'P102': [7990, 0],
+'P103': [4990, 25],
+'P104': [6990, 12],
+'P105': [8990, 8],
+'P106': [7490, 3],
+    }
+
+while True:
+    print("========== MENÚ PRINCIPAL ==========")
+    print("1. Cupos por género")
+    print("2. Búsqueda de películas por rango de precio")
+    print("3. Actualizar precio de película")
+    print("4. Agregar película")
+    print("5. Eliminar película")
+    print("6. Salir")
+    print("=====================================")
+
+    opcion = leer_opcion
+
+    if opcion == 1:
+        genero = input("Ingrese el nombre del genero para ver el cupo disponible: ")
+        if validar_genero == True:
+            print(f"Los cupos de la pelicula elegida son de: {cupos_genero}.")
+        else:
+            print("Error, el genero no puede estar en blanco.")
+
+
+
+
+    elif opcion == 2:
+    elif opcion == 3:
+    elif opcion == 4:
+    elif opcion == 5:
+    elif opcion == 6:                    
+
+
+   
+
+
+
+
+
+
 
 
 
